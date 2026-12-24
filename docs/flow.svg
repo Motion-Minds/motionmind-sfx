@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Plan, place, check, listen; the ratings go into TASTE.md and steer the next plan</title>
+<rect x="0" y="0" width="1000" height="400" rx="20" fill="#f4efe6" />
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1d2b2a"/></marker></defs>
+<rect x="51" y="50" width="205" height="230" rx="16" fill="#fffaf1" stroke="#d9cfbd" stroke-width="2"/>
+<text x="73" y="204" font-size="23" fill="#1d2b2a" font-weight="700" text-anchor="start">1  Plan</text>
+<text x="73" y="234" font-size="16.5" fill="#5c6b67" font-weight="400" text-anchor="start">Your agent writes it,</text>
+<text x="73" y="256" font-size="16.5" fill="#5c6b67" font-weight="400" text-anchor="start">you approve it</text>
+<rect x="282" y="50" width="205" height="230" rx="16" fill="#fffaf1" stroke="#d9cfbd" stroke-width="2"/>
+<text x="304" y="204" font-size="23" fill="#1d2b2a" font-weight="700" text-anchor="start">2  Place</text>
+<text x="304" y="234" font-size="16.5" fill="#5c6b67" font-weight="400" text-anchor="start">Your agent, by each</text>
+<text x="304" y="256" font-size="16.5" fill="#5c6b67" font-weight="400" text-anchor="start">sound's loudest point</text>
+<line x1="259" y1="165" x2="279" y2="165" stroke="#1d2b2a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="513" y="50" width="205" height="230" rx="16" fill="#fffaf1" stroke="#d9cfbd" stroke-width="2"/>
+<text x="535" y="204" font-size="23" fill="#1d2b2a" font-weight="700" text-anchor="start">3  Check</text>
+<text x="535" y="234" font-size="16.5" fill="#5c6b67" font-weight="400" text-anchor="start">The tool measures</text>
+<text x="535" y="256" font-size="16.5" fill="#5c6b67" font-weight="400" text-anchor="start">and prints the fixes</text>
+<line x1="490" y1="165" x2="510" y2="165" stroke="#1d2b2a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="744" y="50" width="205" height="230" rx="16" fill="#fffaf1" stroke="#d9cfbd" stroke-width="2"/>
+<text x="766" y="204" font-size="23" fill="#1d2b2a" font-weight="700" text-anchor="start">4  Listen</text>
+<text x="766" y="234" font-size="16.5" fill="#5c6b67" font-weight="400" text-anchor="start">You rate at most</text>
+<text x="766" y="256" font-size="16.5" fill="#5c6b67" font-weight="400" text-anchor="start">five moments</text>
+<line x1="721" y1="165" x2="741" y2="165" stroke="#1d2b2a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="73" y="88" width="48" height="14" rx="4" fill="#8fc1b0" /><rect x="131" y="88" width="100" height="14" rx="4" fill="#1f4b43" />
+<rect x="73" y="116" width="48" height="14" rx="4" fill="#8fc1b0" /><rect x="131" y="116" width="26" height="4" rx="4" fill="#5c6b67" transform="translate(0 5)"/>
+<rect x="73" y="144" width="48" height="14" rx="4" fill="#8fc1b0" /><rect x="131" y="144" width="100" height="14" rx="4" fill="#1f4b43" />
+<polygon points="304.0,122.3 307.1,121.7 310.2,120.5 313.2,118.2 316.3,114.7 319.4,116.3 322.5,113.1 325.5,112.7 328.6,107.8 331.7,105.6 334.8,106.6 337.8,104.3 340.9,102.6 344.0,106.5 347.1,101.5 350.2,97.4 353.2,102.3 356.3,99.1 359.4,101.6 362.5,89.0 365.5,96.1 368.6,96.1 371.7,91.3 374.8,94.5 377.8,96.0 380.9,98.2 384.0,91.6 387.1,93.4 390.2,98.1 393.2,99.8 396.3,98.5 399.4,99.6 402.5,102.7 405.5,101.8 408.6,104.8 411.7,108.1 414.8,108.5 417.8,109.0 420.9,108.2 424.0,111.6 427.1,111.3 430.2,112.3 433.2,114.3 436.3,115.1 439.4,116.6 442.5,117.8 445.5,119.1 448.6,119.7 451.7,120.8 454.8,121.5 457.8,122.2 460.9,122.3 464.0,122.3 464.0,123.7 460.9,123.7 457.8,123.8 454.8,124.5 451.7,125.2 448.6,126.3 445.5,126.9 442.5,128.2 439.4,129.4 436.3,130.9 433.2,131.7 430.2,133.7 427.1,134.7 424.0,134.4 420.9,137.8 417.8,137.0 414.8,137.5 411.7,137.9 408.6,141.2 405.5,144.2 402.5,143.3 399.4,146.4 396.3,147.5 393.2,146.2 390.2,147.9 387.1,152.6 384.0,154.4 380.9,147.8 377.8,150.0 374.8,151.5 371.7,154.7 368.6,149.9 365.5,149.9 362.5,157.0 359.4,144.4 356.3,146.9 353.2,143.7 350.2,148.6 347.1,144.5 344.0,139.5 340.9,143.4 337.8,141.7 334.8,139.4 331.7,140.4 328.6,138.2 325.5,133.3 322.5,132.9 319.4,129.7 316.3,131.3 313.2,127.8 310.2,125.5 307.1,124.3 304.0,123.7" fill="#1f4b43"/>
+<line x1="362" y1="80" x2="362" y2="166" stroke="#d9522b" stroke-width="3" />
+<path d="M538 95 l6 7 l12 -14" fill="none" stroke="#1f4b43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="571" y="88" width="120" height="14" rx="4" fill="#8fc1b0" />
+<path d="M540 116 l14 14 m0 -14 l-14 14" fill="none" stroke="#d9522b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="571" y="116" width="92" height="14" rx="4" fill="#f0b49f" />
+<path d="M538 151 l6 7 l12 -14" fill="none" stroke="#1f4b43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="571" y="144" width="108" height="14" rx="4" fill="#8fc1b0" />
+<circle cx="796" cy="123" r="30" fill="#1f4b43"/><path d="M787 108 v30 l25 -15z" fill="#fffaf1"/>
+<rect x="842" y="95" width="84" height="24" rx="12" fill="#ffd166" />
+<text x="884" y="113" font-size="15" fill="#1d2b2a" font-weight="700" text-anchor="middle">Fits</text>
+<rect x="842" y="127" width="84" height="24" rx="12" fill="#f4efe6" stroke="#d9cfbd" stroke-width="1.5"/>
+<text x="884" y="144" font-size="15" fill="#1d2b2a" font-weight="400" text-anchor="middle">Too loud</text>
+<path d="M846.5 283 v46 q0 18 -18 18 H171.5 q-18 0 -18 -18 V284" fill="none" stroke="#1d2b2a" stroke-width="3" marker-end="url(#a)"/>
+<rect x="292" y="328" width="416" height="38" rx="19" fill="#ffd166" />
+<text x="500" y="353" font-size="17.5" fill="#1d2b2a" font-weight="700" text-anchor="middle">TASTE.md: your answers steer the next plan</text>
+</svg>

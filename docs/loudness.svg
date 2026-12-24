@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" role="img" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Five bundled sounds at the same volume setting, and how loud each one is</title>
+<rect x="0" y="0" width="1000" height="440" rx="20" fill="#f4efe6" />
+<text x="60" y="54" font-size="21" fill="#1d2b2a" font-weight="700" text-anchor="start">Five sounds, all at data-volume=&quot;1&quot;</text>
+<text x="940" y="54" font-size="17" fill="#5c6b67" font-weight="400" text-anchor="end">louder →</text>
+<line x1="264.61538461538464" y1="80" x2="264.61538461538464" y2="350" stroke="#d9cfbd" stroke-width="1.5" />
+<text x="264.61538461538464" y="374" font-size="16" fill="#5c6b67" font-weight="400" text-anchor="middle">−25</text>
+<line x1="387.69230769230774" y1="80" x2="387.69230769230774" y2="350" stroke="#d9cfbd" stroke-width="1.5" />
+<text x="387.69230769230774" y="374" font-size="16" fill="#5c6b67" font-weight="400" text-anchor="middle">−20</text>
+<line x1="510.7692307692308" y1="80" x2="510.7692307692308" y2="350" stroke="#d9cfbd" stroke-width="1.5" />
+<text x="510.7692307692308" y="374" font-size="16" fill="#5c6b67" font-weight="400" text-anchor="middle">−15</text>
+<line x1="633.8461538461538" y1="80" x2="633.8461538461538" y2="350" stroke="#d9cfbd" stroke-width="1.5" />
+<text x="633.8461538461538" y="374" font-size="16" fill="#5c6b67" font-weight="400" text-anchor="middle">−10</text>
+<line x1="756.9230769230769" y1="80" x2="756.9230769230769" y2="350" stroke="#d9cfbd" stroke-width="1.5" />
+<text x="756.9230769230769" y="374" font-size="16" fill="#5c6b67" font-weight="400" text-anchor="middle">−5</text>
+<line x1="880" y1="80" x2="880" y2="350" stroke="#d9cfbd" stroke-width="1.5" />
+<text x="880" y="374" font-size="16" fill="#5c6b67" font-weight="400" text-anchor="middle">0</text>
+<text x="940" y="374" font-size="16" fill="#5c6b67" font-weight="400" text-anchor="end">LUFS</text>
+<text x="60" y="118" font-size="19" fill="#1d2b2a" font-weight="600" text-anchor="start">sparkle</text>
+<circle cx="784.0" cy="112" r="11" fill="#d9522b"/>
+<text x="804" y="118" font-size="17" fill="#5c6b67" font-weight="400" text-anchor="start">−3.9</text>
+<text x="60" y="170" font-size="19" fill="#1d2b2a" font-weight="600" text-anchor="start">success</text>
+<circle cx="734.8" cy="164" r="11" fill="#1f4b43"/>
+<text x="754.7692307692307" y="170" font-size="17" fill="#5c6b67" font-weight="400" text-anchor="start">−5.9</text>
+<text x="60" y="222" font-size="19" fill="#1d2b2a" font-weight="600" text-anchor="start">whoosh-soft</text>
+<circle cx="638.8" cy="216" r="11" fill="#1f4b43"/>
+<text x="658.7692307692307" y="222" font-size="17" fill="#5c6b67" font-weight="400" text-anchor="start">−9.8</text>
+<text x="60" y="274" font-size="19" fill="#1d2b2a" font-weight="600" text-anchor="start">tap-soft</text>
+<circle cx="523.1" cy="268" r="11" fill="#1f4b43"/>
+<text x="543.0769230769231" y="274" font-size="17" fill="#5c6b67" font-weight="400" text-anchor="start">−14.5</text>
+<text x="60" y="326" font-size="19" fill="#1d2b2a" font-weight="600" text-anchor="start">click</text>
+<circle cx="316.3" cy="320" r="11" fill="#d9522b"/>
+<text x="336.3076923076923" y="326" font-size="17" fill="#5c6b67" font-weight="400" text-anchor="start">−22.9</text>
+<line x1="316.3076923076923" y1="396" x2="784" y2="396" stroke="#d9522b" stroke-width="3" />
+<line x1="316.3076923076923" y1="388" x2="316.3076923076923" y2="404" stroke="#d9522b" stroke-width="3" />
+<line x1="784" y1="388" x2="784" y2="404" stroke="#d9522b" stroke-width="3" />
+<text x="550.1538461538462" y="420" font-size="18" fill="#d9522b" font-weight="700" text-anchor="middle">19 dB apart</text>
+</svg>
