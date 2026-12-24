@@ -46,7 +46,8 @@ so look at the skipped count. `typecheck` covers `src/` only, not `test/`.
 - No runtime dependencies.
 - Not published on npm: people install from a clone, so `prepare` builds and `"private": true` guards against a mistake.
 - `examples/demo` must pass `check` (a test holds it to that). After changing it, render again to `renders/demo.mp4` and
-  redo the pictures in `docs/`.
+  redo the pictures in `docs/`: `node docs/illustrate.ts` draws all but `frames.png` (`check --frames`) and `listen.jpg` (`ui`). Run it
+  after changing a bundled sound too; it needs `rsvg-convert`.
 - A new bundled sound: put it in its category folder, run `node src/cli.ts scan --library library`, then fill in `source`,
   `license` and `tags` in `library/catalog.json`.
 - The levels in `sound-map.md` come from measuring approved films, not from theory. Change them on evidence.

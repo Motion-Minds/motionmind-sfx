@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>How far each effect of the example is from its planned level, in the first attempt and after the check</title>
+<rect x="0" y="0" width="1000" height="400" rx="20" fill="#f4efe6" />
+<text x="60" y="54" font-size="21" fill="#1d2b2a" font-weight="700" text-anchor="start">Distance from the planned level</text>
+<rect x="498" y="82" width="204" height="226" rx="8" fill="#8fc1b0" opacity="0.55"/>
+<line x1="600" y1="82" x2="600" y2="308" stroke="#1f4b43" stroke-width="2.5" />
+<text x="600" y="336" font-size="17" fill="#1f4b43" font-weight="700" text-anchor="middle">as planned, ±3 dB</text>
+<text x="260" y="336" font-size="17" fill="#5c6b67" font-weight="400" text-anchor="start">← too quiet</text>
+<text x="940" y="336" font-size="17" fill="#5c6b67" font-weight="400" text-anchor="end">too loud →</text>
+<text x="60" y="148" font-size="19" fill="#1d2b2a" font-weight="600" text-anchor="start">whoosh-soft</text>
+<line x1="729.2" y1="142" x2="596.6" y2="142" stroke="#d9522b" stroke-width="2.5" stroke-dasharray="3 6" stroke-linecap="round"/>
+<circle cx="729.2" cy="142" r="10" fill="#f4efe6" stroke="#d9522b" stroke-width="4"/>
+<circle cx="596.6" cy="142" r="11" fill="#1f4b43"/>
+<text x="751.2" y="148" font-size="18" fill="#d9522b" font-weight="700" text-anchor="start">+4 dB</text>
+<text x="60" y="214" font-size="19" fill="#1d2b2a" font-weight="600" text-anchor="start">click</text>
+<line x1="351.79999999999995" y1="208" x2="596.6" y2="208" stroke="#d9522b" stroke-width="2.5" stroke-dasharray="3 6" stroke-linecap="round"/>
+<circle cx="351.8" cy="208" r="10" fill="#f4efe6" stroke="#d9522b" stroke-width="4"/>
+<circle cx="596.6" cy="208" r="11" fill="#1f4b43"/>
+<text x="329.79999999999995" y="214" font-size="18" fill="#d9522b" font-weight="700" text-anchor="end">−7 dB</text>
+<text x="60" y="280" font-size="19" fill="#1d2b2a" font-weight="600" text-anchor="start">success</text>
+<line x1="878.8" y1="274" x2="606.8" y2="274" stroke="#d9522b" stroke-width="2.5" stroke-dasharray="3 6" stroke-linecap="round"/>
+<circle cx="878.8" cy="274" r="10" fill="#f4efe6" stroke="#d9522b" stroke-width="4"/>
+<circle cx="606.8" cy="274" r="11" fill="#1f4b43"/>
+<text x="900.8" y="280" font-size="18" fill="#d9522b" font-weight="700" text-anchor="start">+8 dB</text>
+<circle cx="70" cy="370" r="8" fill="#f4efe6" stroke="#d9522b" stroke-width="3.5"/>
+<text x="88" y="376" font-size="17" fill="#5c6b67" font-weight="400" text-anchor="start">first attempt, every sound at data-volume=&quot;0.3&quot;</text>
+<circle cx="560" cy="370" r="9" fill="#1f4b43"/>
+<text x="578" y="376" font-size="17" fill="#5c6b67" font-weight="400" text-anchor="start">after setting the values the check printed</text>
+</svg>
