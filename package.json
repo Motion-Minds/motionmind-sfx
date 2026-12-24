@@ -1,0 +1,18 @@
+{
+  "name": "motionmind-sfx",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Plan, place, check and listen to the sound effects of a HyperFrames video",
+  "license": "UNLICENSED",
+  "type": "module",
+  "bin": { "motionmind-sfx": "bin/motionmind-sfx.mjs" },
+  "files": ["bin", "dist", "library", "skill", "web", "NOTICE.md"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\"",
+    "prepack": "npm run build"
+  },
+  "devDependencies": { "@types/node": "26.6.5", "typescript": "5.9.3" }
+}

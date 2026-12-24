@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Listen to the effects</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="stage"><video id="video" controls playsinline preload="metadata"></video></div>
+      <section>
+        <header>
+          <h1>Listen to the effects</h1>
+          <p id="progress" role="status">Measuring the sounds…</p>
+        </header>
+        <p class="hint">Play each moment, once with headphones and once on a phone speaker if you can. Your answers are saved in TASTE.md, which your agent reads before planning the next video.</p>
+        <label class="name">Your name <input id="name" maxlength="60" autocomplete="name" /></label>
+        <div id="message" class="message" role="alert" hidden></div>
+        <ol id="moments"></ol>
+      </section>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

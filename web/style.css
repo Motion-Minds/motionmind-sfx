@@ -1,0 +1,32 @@
+:root { color-scheme: light dark; --bg: light-dark(#f7f7f5, #131416); --card: light-dark(#fff, #1c1e21); --line: light-dark(#d9d9d4, #34373c); --text: light-dark(#1b1c1e, #ececea); --soft: light-dark(#5d6066, #a3a7ae); --on: light-dark(#1b1c1e, #ececea); --on-text: light-dark(#fff, #131416); }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, sans-serif; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 32px; max-width: 1080px; margin: 0 auto; padding: 32px 24px; align-items: start; }
+.stage { position: sticky; top: 24px; }
+video { display: block; width: 100%; max-height: calc(100vh - 48px); background: #000; border-radius: 10px; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+h1 { font-size: 22px; margin: 0; }
+header p { margin: 0; color: var(--soft); }
+.hint, .question { color: var(--soft); }
+button, input { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; }
+button { cursor: pointer; }
+button:disabled { opacity: 0.5; }
+button:hover, input:hover { border-color: var(--soft); }
+:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.name { display: flex; align-items: center; gap: 10px; color: var(--soft); }
+.name input { color: var(--text); }
+.message { white-space: pre-line; margin-top: 16px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+ol { list-style: none; margin: 20px 0 0; padding: 0; }
+li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 18px 0; border-top: 1px solid var(--line); }
+.play { font-variant-numeric: tabular-nums; align-self: start; padding: 7px 8px; }
+.play.on, .chip[aria-pressed="true"] { background: var(--on); color: var(--on-text); border-color: var(--on); }
+.body { display: grid; gap: 8px; overflow-wrap: anywhere; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.note { display: flex; gap: 8px; }
+.note input { flex: 1; min-width: 0; }
+@media (max-width: 760px) {
+  main { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 16px; }
+  .stage { top: 0; z-index: 1; background: var(--bg); padding-bottom: 8px; }
+  video { max-height: 38vh; }
+}
