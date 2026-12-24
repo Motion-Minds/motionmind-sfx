@@ -150,3 +150,9 @@ test("a missing plan, project or library is named", (t) => {
   assert.match(cli(["check"]).stderr, /Project folder is missing/);
   assert.match(cli(["check", root, "--frame"]).stderr, /Unknown option/);
 });
+
+test("the example passes its own check", { skip }, () => {
+  const res = cli(["check", "examples/demo"]);
+  assert.equal(res.code, 0, res.stdout + res.stderr);
+  assert.doesNotMatch(res.stdout, /^!/m);
+});

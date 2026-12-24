@@ -1,4 +1,7 @@
 node_modules/
 dist/
+.sfx/
+.hyperframes/
+examples/*/TASTE.md
 .DS_Store
 *.tgz

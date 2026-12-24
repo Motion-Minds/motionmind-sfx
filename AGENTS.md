@@ -3,7 +3,7 @@
 Node 22.18+ for development (tests run the TypeScript source directly), `ffmpeg` and `ffprobe` on PATH.
 
 ```bash
-npm install
+npm install                                          # also builds dist/
 npm run typecheck && npm test
 npm run build                                        # dist/, needed by bin/motionmind-sfx.mjs
 node src/cli.ts check <project>                      # run from source
@@ -19,6 +19,9 @@ node --test --test-name-pattern="peak" test/check.test.ts
 - The skill in `skill/` documents commands and numbers: change both together, and `HELP` in `src/cli.ts`.
 - Tests never call the real HyperFrames; they put a fake `npx` first on PATH.
 - No runtime dependencies.
+- Not published on npm: people install from a clone, so `prepare` builds and `"private": true` guards against a mistake.
+- `examples/demo` must pass `check` (a test holds it to that). After changing it, render again to `renders/demo.mp4` and
+  redo the pictures in `docs/`.
 - The levels in `sound-map.md` come from measuring approved films, not from theory. Change them on evidence.
 
 `README.md` says what the tool cannot do; keep that list honest. Code and skill are MIT, bundled

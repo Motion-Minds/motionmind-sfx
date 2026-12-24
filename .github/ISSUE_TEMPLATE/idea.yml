@@ -1,0 +1,15 @@
+name: Idea
+description: Something the tool or the skill should do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Which problem would it solve?
+      description: A real video where you missed it is the best argument.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could it work?
