@@ -1,5 +1,6 @@
 ---
 name: motionmind-sfx
+license: MIT
 description: "Plan, choose, place and check the sound effects of a HyperFrames video (HTML rendered to video), with or without MotionMind. Use when the user asks for SFX, sound effects, sound design, whoosh/click/pop/riser/impact sounds or an SFX plan, or says the sound is late, too loud, too busy, cheap or missing. Also use it at the storyboard and build steps of any HyperFrames video that has sound effects."
 ---
 

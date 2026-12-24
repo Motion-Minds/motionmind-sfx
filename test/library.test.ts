@@ -38,7 +38,9 @@ test("the skill is installed and updated, but a foreign one is left alone", (t) 
   const root = tempDir(t);
   installSkill(root);
   installSkill(root);
-  assert.ok(fs.existsSync(path.join(root, ".claude", "skills", "motionmind-sfx", "SKILL.md")));
+  const skill = path.join(root, ".claude", "skills", "motionmind-sfx");
+  assert.ok(fs.existsSync(path.join(skill, "SKILL.md")));
+  assert.equal(fs.readFileSync(path.join(skill, "LICENSE"), "utf8"), fs.readFileSync(path.join(import.meta.dirname, "..", "LICENSE"), "utf8"));
   const other = tempDir(t);
   fs.mkdirSync(path.join(other, ".agents", "skills", "motionmind-sfx"), { recursive: true });
   assert.throws(() => installSkill(other), /already exists/);

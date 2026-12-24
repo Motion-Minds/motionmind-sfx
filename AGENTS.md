@@ -21,5 +21,5 @@ node --test --test-name-pattern="peak" test/check.test.ts
 - No runtime dependencies.
 - The levels in `sound-map.md` come from measuring approved films, not from theory. Change them on evidence.
 
-`README.md` says what the tool cannot do; keep that list honest. No licence has been chosen yet (`UNLICENSED`, private);
-`NOTICE.md` must stay in every copy.
+`README.md` says what the tool cannot do; keep that list honest. Code and skill are MIT, bundled
+sounds CC0 only (`CONTRIBUTING.md`). `skill/motionmind-sfx/LICENSE` is a copy of `LICENSE`, because the skill is installed on its own.

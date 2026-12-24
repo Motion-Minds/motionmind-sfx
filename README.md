@@ -14,6 +14,7 @@ measures what can be measured and asks you to listen to the rest.
 Needs Node.js 22+, `ffmpeg` and `ffprobe`. Not on npm yet; from a checkout:
 
 ```bash
+git clone https://github.com/Motion-Minds/motionmind-sfx.git && cd motionmind-sfx
 npm install && npm run build && npm link
 motionmind-sfx skill install ~/my-videos      # the agent skill, for Claude Code, Codex, …
 ```
@@ -34,3 +35,11 @@ lists all commands.
 - Music and voice are measured together.
 - Two sounds that hide each other only in some frequencies are not noticed.
 - "The picture moves most …" is a hint: a bigger movement close by causes the same note.
+
+## Contributing
+See `CONTRIBUTING.md`; security problems go through `SECURITY.md`.
+
+## Licence
+Code and skill: [MIT](LICENSE). Bundled sounds: CC0 1.0, free in personal and commercial videos without credit
+([details](library/LICENSE.md)). Sounds you add yourself keep their own licence; `check` reports the ones without a recorded
+licence. Origins and thanks: `NOTICE.md`.
